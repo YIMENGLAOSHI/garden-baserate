@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-15 · 48 次提交 · **千界花园 J4 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-baserate/commits/main) · **千界花园 J4 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 任何二分类主张必须披露目标场景 prevalence；PPV 由披露基率复算，不得以 AUC/灵敏度冒充部署价值。未披露 ⇒ 主张受阻。
 
@@ -55,7 +55,7 @@ python3 tools/ppv.py --prevalence 0.01 --sensitivity 0.9 --specificity 0.95
 
 | 项目 | 关系 |
 |---|---|
-| [garden-medfalsify](https://github.com/yimeng2026/garden-medfalsify) | 医学主张披露 |
-| [garden-forecast-null](https://github.com/yimeng2026/garden-forecast-null) | 预测主张披露 |
+| [garden-medfalsify](https://github.com/YIMENGLAOSHI/garden-medfalsify) | 医学主张披露 |
+| [garden-forecast-null](https://github.com/YIMENGLAOSHI/garden-forecast-null) | 预测主张披露 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
